@@ -25,4 +25,11 @@ Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen
 Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohjausmerkkejä. Ne ilmenevät seuraavasta taukoset.
 | Symboli | Suomi | Englanti | Käyttötarkoitus |
 |---|---|---|---|
+&#124; | Pukki(tus) | Pipe(line) |Komennon tulosten ohjaaminen seuraavalle komennolle 
+> | uudelleen ohjaus | redirect | komennon tulosten ohjaaminen tiedostoon
+< | tiedoston luku | read | komennon syötteen lukeminen tiedostosta (ei btoimi kaikkein komentojen yhtehdessä)
+. | nykyinen hakemisto | current directory | vittattaan siihen hakemistoon. jossa olln. Tarvitaan esim. `.ps1`-tiedostojen ajamisen, esim. `Activate.ps1`
+.. | isäntähakemisto |parent directory | kättataan siirryttäessä ylemmän tas hakmeistoon `cd ..`
+~ | kotihakemisto | home directory | Windows: käyttäjän profiilipolku, Linux käyttäjän  Home-kansio
+$ | dollari | dollat | muuttujan tunniste, esim. | `$FileName` 
 `|` | Putki(tus) | Pip(line) | komennon tuosten ohjaaminen seuraavalle komennolle `>

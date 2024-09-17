@@ -8,11 +8,13 @@ Nykyisin Windows-käyttöjärjestelmän mukana tulee oma ohjelmointikileli, jonk
 |---|---|---|---|
 md | mkdir | mkdir | Luo uuden hakemiston esim. `md libraries`
 cd | Set-Location | cd | Vaihteaa hakemistoa, esim. `cd C:\User\Adm` `.` on nykyinen hakemisto, `..` ylemmän tasoon hakemisto.
-rd | Remove-Item | rd | Poisraa hakemiston, esim. `rd huuhaa`
+rd | Remove-Item | rmdir | Poisraa hakemiston, esim. `rd huuhaa`
 dir | Get-Childitem | ls | Näyttää hakemiston sisällön, esim `dir C\User\Adm\Pictures`
 Type | Get- Content | cat | Tuolostaa tekstitiedostojen sisällön, esim `type requirements.txt`
 copy | Copy-Item | cp | Kopioi tiedoston toiseen hakemistoon, esim. `Copy requirements.txt C:\Varmistukset\requirements.old`
 del | Remove-Item | rm | Poistaa tiedoston , esim. `del requirements.txt`
 
 > :Warning: Samasta PowerShell komentosovelmasta (Commandlet) saattaa olla useita aliaksia.
-Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alekupueräisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot tiedoston kansio poistamistaan.
+Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alekupueräisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot ja tiedoston kansio poistamiseen.
+
+| :bulb: PowerShell mandollistaa myös CMD-komentojen ja ohjelmien suoittamisen `&`-merkin avulla, esim. `&Exell`tai `&Exell.exe`käynnistää Exell

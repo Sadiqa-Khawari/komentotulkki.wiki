@@ -3,12 +3,11 @@ Windows- järjestelmässä voidan suorittaa käyttöjärjestelmän komentoja kom
 
 # PowerShell-tulkki
 Nykyisin Windows-käyttöjärjestelmän mukana tulee oma ohjelmointikileli, jonka on tarkoitus korvata vanhempi komentotulkki, josta puuttavat kunnolliset ohjelmarakenteet. kuten silmukat. PowerShell on tarkoitettu komentojen suorittamisen automatosointiin ja siinä voi halutessaan käyttää varsinaisten. PowerShell-komentojen sijaan tutumpia DOS- tai Linux-komentoja.
-
 | CMD/DOS | PowerShell | DOS | Linux | Tarkoitus |
 |---|---|---|---|
-md | mkdir | mkdir | Luo uuden hakemiston esim. `md libraries`
-cd | Set-Location | cd | Vaihteaa hakemistoa, esim. `cd C:\User\Adm` `.` on nykyinen hakemisto, `..` ylemmän tasoon hakemisto.
-rd | Remove-Item | rmdir | Poisraa hakemiston, esim. `rd huuhaa`
+| md | mkdir | mkdir | Luo uuden hakemiston esim. `md libraries`
+| cd | Set-Location | cd | Vaihteaa hakemistoa, esim. `cd C:\User\Adm` `.` on nykyinen hakemisto, `..` ylemmän tasoon hakemisto.
+| rd | Remove-Item | rmdir | Poisraa hakemiston, esim. `rd huuhaa`
 dir | Get-Childitem | ls | Näyttää hakemiston sisällön, esim `dir C\User\Adm\Pictures`
 Type | Get- Content | cat | Tuolostaa tekstitiedostojen sisällön, esim `type requirements.txt`
 copy | Copy-Item | cp | Kopioi tiedoston toiseen hakemistoon, esim. `Copy requirements.txt C:\Varmistukset\requirements.old`

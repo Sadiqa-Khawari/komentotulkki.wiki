@@ -14,6 +14,8 @@ Type | Get- Content | cat | Tuolostaa tekstitiedostojen sisällön, esim `type r
 copy | Copy-Item | cp | Kopioi tiedoston toiseen hakemistoon, esim. `Copy requirements.txt C:\Varmistukset\requirements.old`
 del | Remove-Item | rm | Poistaa tiedoston , esim. `del requirements.txt`
 
+Tarkempia ohjeita PowerShell-skri
+
 > :Warning: Samasta PowerShell komentosovelmasta (Commandlet) saattaa olla useita aliaksia.
 Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alekupueräisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot ja tiedoston kansio poistamiseen.
 

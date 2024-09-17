@@ -19,4 +19,10 @@ Tarkempia ohjeita PowerShell-skri
 > :Warning: Samasta PowerShell komentosovelmasta (Commandlet) saattaa olla useita aliaksia.
 Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alekupueräisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot ja tiedoston kansio poistamiseen.
 
-| :bulb: PowerShell mandollistaa myös CMD-komentojen ja ohjelmien suoittamisen `&`-merkin avulla, esim. `&Exell`tai `&Exell.exe`käynnistää Exell
+| :bulb: PowerShell mandollistaa myös CMD-komentojen ja ohjelmien suoittamisen `&`-merkin avulla, esim. `&Exell`tai `&Exell.exe`käynnistää Exell-sovelluksen.
+
+## ohjelmerkit
+Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohjausmerkkejä. Ne ilmenevät seuraavasta taukoset.
+| Symboli | Suomi | Englanti | Käyttötarkoitus |
+|---|---|---|---|
+`|` | Putki(tus) | Pip(line) | komennon tuosten ohjaaminen seuraavalle komennolle `>

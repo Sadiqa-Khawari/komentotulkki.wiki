@@ -34,5 +34,5 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 `$`  | dollari | dollat | muuttujan tunniste, esim. | `$FileName` 
 `&` | et- merkki | and sing | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
 `/` | kauttaviiva | alash | hakemistoerotin Linux ja html-ohjemointi, DOS-komentojen valitsimet
-`\´ | kenoviiva | backslash | Hakemistoeroitin Windows
+`\` | kenoviiva | backslash | Hakemistoeroitin Windows
 `|` | Putki(tus) | Pip(line) | komennon tuosten ohjaaminen seuraavalle komennolle `>

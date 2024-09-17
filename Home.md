@@ -35,4 +35,3 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 `&` | et- merkki | and sing | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
 `/` | kauttaviiva | alash | hakemistoerotin Linux ja html-ohjemointi, DOS-komentojen valitsimet
 `\` | kenoviiva | backslash | Hakemistoeroitin Windows
-`|` | Putki(tus) | Pip(line) | komennon tuosten ohjaaminen seuraavalle komennolle `>
